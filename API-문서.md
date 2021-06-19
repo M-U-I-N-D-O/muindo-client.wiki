@@ -1,0 +1,2 @@
+- API 문서 : http://muindoooapi.azurewebsites.net/swagger-ui/
+- endpoint : https://muindoooapi.azurewebsites.net/
